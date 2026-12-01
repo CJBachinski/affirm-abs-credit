@@ -2,15 +2,9 @@
 
 [![tests](https://github.com/CJBachinski/affirm-abs-credit/actions/workflows/tests.yml/badge.svg)](https://github.com/CJBachinski/affirm-abs-credit/actions/workflows/tests.yml)
 
-*A portfolio project, written as the memo I would hand a credit committee: the deal, the model, how much loss each class can take, and what I would watch.*
+This is an independent analysis built from public documents: rating agency presales and press releases, and Affirm's SEC filings. It is not a credit rating and it is not investment advice. I have no connection to Affirm or to any rating agency. The deal is a private (Rule 144A) offering, so I have not seen the offering memorandum, the loan tape or a servicer report. Every number below is generated from the files in `outputs/` by `scripts/build_docs.py`, and every input is listed with its source in [WALKTHROUGH.md](WALKTHROUGH.md). I built this with the help of Claude Code.
 
-**To:** Structured credit committee (hypothetical)<br>
-**From:** Chris Bachinski<br>
-**Subject:** How much loss can each class of Affirm Asset Securitization Trust 2026-X2 absorb?
-
-> This is an independent student analysis built from public documents: rating-agency presales and press releases, and Affirm's SEC filings. It is not a credit rating and it is not investment advice. I have no connection to Affirm or to any rating agency. The deal is a private (Rule 144A) offering, so I have not seen the offering memorandum, the loan tape or a servicer report. Every number below is generated from the files in `outputs/` by `scripts/build_docs.py`, and every input is listed with its source in [WALKTHROUGH.md](WALKTHROUGH.md). I built this with Claude Code.
-
-## 1. Bottom line
+## 1. Overview
 
 In my model all four classes are repaid in full in the base case, and each one survives the stress S&P applies to its rating. Class A does not lose a dollar until 47.7% of the pool has defaulted, 6.2 times S&P's expected loss. Class D is the thin one. It breaks at 22.4%, 2.9 times expected, and that margin depends on losses being recognised promptly.
 
