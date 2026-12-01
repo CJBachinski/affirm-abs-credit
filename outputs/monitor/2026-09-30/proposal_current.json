@@ -1,0 +1,210 @@
+{
+ "filing": "afrm-10q-2026-09-30.md",
+ "model": "claude-opus-5-5",
+ "models_seen": [
+  "claude-opus-5-5"
+ ],
+ "turns": 10,
+ "stopped": "submitted",
+ "usage": {
+  "input": 22,
+  "output": 4093,
+  "cache_write": 21900,
+  "cache_read": 111299
+ },
+ "cost_usd": 0.2137,
+ "proposal": {
+  "findings": [
+   {
+    "metric": "funding_capacity_total",
+    "value": 15091448,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Total |  | $ | 15,091,448 |  |  | $ | 9,178,740 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "funding_principal_outstanding",
+    "value": 9178740,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Total |  | $ | 15,091,448 |  |  | $ | 9,178,740 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "us_warehouse_commitment",
+    "value": 6.3,
+    "unit": "USD billions",
+    "period": "2026-09-30",
+    "quote": "Our U.S. warehouse credit facilities allow us to borrow up to an aggregate of $6.3 billion, and mature between fiscal years 2028 and 2034.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "us_warehouse_drawn",
+    "value": 2.1,
+    "unit": "USD billions",
+    "period": "2026-09-30",
+    "quote": "As of September 30, 2026, we have drawn an aggregate of $2.1 billion on our warehouse credit facilities.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "vfn_commitment",
+    "value": 1.4,
+    "unit": "USD billions",
+    "period": "2026-09-30",
+    "quote": "Our VFN allows us to borrow up to an aggregate of $1.4 billion and matures in fiscal year 2032.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "vfn_drawn",
+    "value": 161.4,
+    "unit": "USD millions",
+    "period": "2026-09-30",
+    "quote": "As of September 30, 2026, we have drawn an aggregate of $161.4 million on our VFN.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "available_funding_capacity",
+    "value": 5.9,
+    "unit": "USD billions",
+    "period": "2026-09-30",
+    "quote": "$5.9 billion in available funding debt capacity, excluding our purchase commitments from third party loan buyers",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "cash_and_securities",
+    "value": 3005207,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Cash, cash equivalent and investments in debt securities |  | $ | 3,005,207 |  |  | $ | 2,602,680 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "securitization_notes_outstanding",
+    "value": 6221183,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Notes issued by securitization trusts |  | 6,221,183 |  |  | 5,331,229 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "funding_debt",
+    "value": 2904541,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Funding debt |  | 2,904,541 |  |  | 3,333,248 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "third_party_and_offbs_loans",
+    "value": 10.8,
+    "unit": "USD billions",
+    "period": "2026-09-30",
+    "quote": "As of September 30, 2026, the aggregate outstanding balance of loans held by third-party investors and off-balance sheet securitizations was $10.8 billion.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "equity_pct_of_platform",
+    "value": 5,
+    "unit": "percent",
+    "period": "2026-09-30",
+    "quote": "As of September 30, 2026 and June 30, 2026, our equity capital as a percentage of our total platform portfolio was 5% and 4%, respectively.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "loans_hfi",
+    "value": 10010781,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Total amortized cost basis |  | $ | 4,948,986 |  |  | $ | 4,774,069 |  |  | $ | 251,067 |  |  | $ | 33,141 |  |  | $ | 3,316 |  |  | $ | 202 |  |  | $ | 10,010,781 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_4_29",
+    "value": 299028,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| 4 \u2013 29 calendar days past due |  | 88,231 |  |  | 202,479 |  |  | 7,868 |  |  | 416 |  |  | 33 |  |  | 1 |  |  | 299,028 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_30_59",
+    "value": 124276,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| 30 \u2013 59 calendar days past due |  | 26,700 |  |  | 93,375 |  |  | 4,046 |  |  | 140 |  |  | 15 |  |  | \u2014 |  |  | 124,276 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_60_89",
+    "value": 92387,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| 60 \u2013 89 calendar days past due |  | 2,750 |  |  | 85,992 |  |  | 3,497 |  |  | 136 |  |  | 12 |  |  | \u2014 |  |  | 92,387 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_90_119",
+    "value": 78353,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| 90 \u2013 119 calendar days past due(1) |  | \u2014 |  |  | 74,019 |  |  | 4,064 |  |  | 182 |  |  | 59 |  |  | 29 |  |  | 78,353 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "allowance",
+    "value": 636124,
+    "unit": "USD thousands",
+    "period": "2026-09-30",
+    "quote": "| Allowance for credit losses |  | (636,124) |  |  | (563,295) |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "net_charge_offs",
+    "value": 178814,
+    "unit": "USD thousands",
+    "period": "three months ended 2026-09-30",
+    "quote": "| Current period net charge-offs |  | (2,282) |  |  | (170,881) |  |  | (10,198) |  |  | 2,620 |  |  | 1,370 |  |  | 557 |  |  | (178,814) |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "provision",
+    "value": 259357,
+    "unit": "USD thousands",
+    "period": "three months ended 2026-09-30",
+    "quote": "| Provision for credit losses |  |  |  |  |  | 259,357 |  |  | 162,752 |  |",
+    "prior_value": 162752,
+    "prior_period": "three months ended 2025-09-30"
+   },
+   {
+    "metric": "loan_modification_rate",
+    "value": 0.17,
+    "unit": "percent",
+    "period": "three months ended 2026-09-30",
+    "quote": "The volume of loan modifications during the fiscal quarter ended September 30, 2026 increased to 0.17% up from 0.12% in the same period in 2025.",
+    "prior_value": 0.12,
+    "prior_period": "three months ended 2025-09-30"
+   }
+  ],
+  "not_found": []
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "filing": "afrm-10k-2026-06-30.md",
+ "model": "claude-opus-5-5",
+ "models_seen": [
+  "claude-opus-5-5"
+ ],
+ "turns": 8,
+ "stopped": "submitted",
+ "usage": {
+  "input": 18,
+  "output": 2997,
+  "cache_write": 16758,
+  "cache_read": 63435
+ },
+ "cost_usd": 0.1565,
+ "proposal": {
+  "findings": [
+   {
+    "metric": "funding_capacity_total",
+    "value": 14011895,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Total |  | $ | 14,011,895 |  |  | $ | 8,709,015 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "funding_principal_outstanding",
+    "value": 8709015,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Total |  | $ | 14,011,895 |  |  | $ | 8,709,015 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "us_warehouse_commitment",
+    "value": 6.1,
+    "unit": "USD billions",
+    "period": "2026-06-30",
+    "quote": "Our U.S. warehouse credit facilities allow us to borrow up to an aggregate of $6.1 billion, and mature between 2028 and 2032.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "us_warehouse_drawn",
+    "value": 2.4,
+    "unit": "USD billions",
+    "period": "2026-06-30",
+    "quote": "As of June 30, 2026, we have drawn an aggregate of $2.4 billion on our warehouse credit facilities.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "vfn_commitment",
+    "value": 1.4,
+    "unit": "USD billions",
+    "period": "2026-06-30",
+    "quote": "Our VFN allows us to borrow up to an aggregate of $1.4 billion and matures in fiscal year 2032.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "vfn_drawn",
+    "value": 356.9,
+    "unit": "USD millions",
+    "period": "2026-06-30",
+    "quote": "As of June 30, 2026, we have drawn an aggregate of $356.9 million on our VFN.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "available_funding_capacity",
+    "value": 5.3,
+    "unit": "USD billions",
+    "period": "2026-06-30",
+    "quote": "As of June 30, 2026, we had $2.6 billion in cash and cash equivalents and available for sale securities, $5.3 billion in available funding debt capacity, excluding our purchase commitments from third-party loan buyers, and $675.0 million in borrowing capacity available under our revolving credit facility.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "cash_and_securities",
+    "value": 2602680,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Cash, cash equivalent and investments in debt securities |  | $ | 2,602,680 |  |  | $ | 2,225,880 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "securitization_notes_outstanding",
+    "value": 5331229,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Notes issued by securitization trusts |  | 5,331,229 |  |  | 4,833,855 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "funding_debt",
+    "value": 3333248,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Funding debt |  | 3,333,248 |  |  | 1,622,808 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "third_party_and_offbs_loans",
+    "value": 10.0,
+    "unit": "USD billions",
+    "period": "2026-06-30",
+    "quote": "As of June 30, 2026, the aggregate outstanding balance of loans held by third-party investors and off-balance sheet securitizations was $10.0 billion.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "equity_pct_of_platform",
+    "value": 4,
+    "unit": "percent",
+    "period": "2026-06-30",
+    "quote": "As of both June 30, 2026 and June 30, 2025, our equity capital as a percentage of our total platform portfolio was 4%.",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "loans_hfi",
+    "value": 9466383,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Total amortized cost basis |  | $ | 8,972,573 |  |  | $ | 440,680 |  |  | $ | 45,570 |  |  | $ | 7,246 |  |  | $ | 277 |  |  | $ | 37 |  |  | $ | 9,466,383 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_4_29",
+    "value": 250925,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| 4 \u2013 29 calendar days past due |  | 235,777 |  |  | 14,459 |  |  | 616 |  |  | 70 |  |  | 3 |  |  | \u2014 |  |  | 250,925 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_30_59",
+    "value": 95995,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| 30 \u2013 59 calendar days past due |  | 87,890 |  |  | 7,826 |  |  | 252 |  |  | 26 |  |  | 1 |  |  | \u2014 |  |  | 95,995 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_60_89",
+    "value": 77621,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| 60 \u2013 89 calendar days past due |  | 69,564 |  |  | 7,817 |  |  | 211 |  |  | 28 |  |  | 1 |  |  | \u2014 |  |  | 77,621 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "dq_90_119",
+    "value": 63887,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| 90 \u2013 119 calendar days past due(1) |  | 54,785 |  |  | 8,670 |  |  | 330 |  |  | 72 |  |  | 20 |  |  | 10 |  |  | 63,887 |  |",
+    "prior_value": null,
+    "prior_period": null
+   },
+   {
+    "metric": "allowance",
+    "value": 563295,
+    "unit": "USD thousands",
+    "period": "2026-06-30",
+    "quote": "| Allowance for credit losses |  | (563,295) |  |  | (396,929) |  |",
+    "prior_value": null,
+    "prior_period": null
+   }
+  ],
+  "not_found": []
+ }
+}
