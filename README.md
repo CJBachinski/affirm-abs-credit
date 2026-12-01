@@ -1,5 +1,7 @@
 # Affirm 2026-X2: an independent credit analysis
 
+[![tests](https://github.com/CJBachinski/affirm-abs-credit/actions/workflows/tests.yml/badge.svg)](https://github.com/CJBachinski/affirm-abs-credit/actions/workflows/tests.yml)
+
 *A portfolio project, written as the memo I would hand a credit committee: the deal, the model, how much loss each class can take, and what I would watch.*
 
 **To:** Structured credit committee (hypothetical)<br>
