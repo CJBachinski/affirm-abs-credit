@@ -248,6 +248,12 @@
     "rejected": [],
     "not_found": [],
     "unanswered": []
+   },
+   "second_copy": {
+    "filing": "afrm-20260930-10q.txt",
+    "accepted": 21,
+    "of": 21,
+    "rejected": []
    }
   },
   "previous": {
@@ -465,6 +471,12 @@
     "rejected": [],
     "not_found": [],
     "unanswered": []
+   },
+   "second_copy": {
+    "filing": "afrm-20260630-10k.txt",
+    "accepted": 18,
+    "of": 18,
+    "rejected": []
    }
   }
  },
@@ -904,6 +916,8 @@
   "not_found": 0,
   "unanswered": 0,
   "turns": 18,
+  "second_copy_accepted": 39,
+  "second_copy_checked": 39,
   "cost_usd": 0.3702
  }
 }

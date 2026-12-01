@@ -225,6 +225,7 @@ Run on the 10-Q for 30 September 2026 and the 10-K for 30 June 2026 with Claude 
 | Proposed by the model | 39 |
 | Accepted by the quote check | 39 |
 | Rejected | 0 |
+| Accepted figures that also pass against the copies fetched directly from the SEC | 39 of 39 |
 | Prior-quarter figures from the 10-K that are also printed in the 10-Q | 9 of 11 |
 | Model turns | 18 |
 | API cost | $0.37 |
@@ -278,6 +279,8 @@ uv run python scripts/run_monitor.py --recheck 2026-09-30   # re-check the saved
 ```
 
 `build_all.py` needs LibreOffice (`soffice`) to calculate the workbook. It does not call a model: the monitor's saved run is re-checked, not re-run.
+
+The model read a markdown copy of each filing. The same filings were later fetched straight from EDGAR with `--fetch`, and every accepted quote is re-checked against those copies too.
 
 A fresh monitor run needs an Anthropic API key in the environment, and a live fetch from EDGAR needs `SEC_USER_AGENT` set to your name and email, which the SEC asks of automated clients. I keep the key in a secrets manager and inject it per command:
 

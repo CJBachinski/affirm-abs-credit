@@ -271,3 +271,15 @@ def test_prior_quarter_balances_agree_across_the_two_filings():
     check = json.loads((SAVED / "report.json").read_text())["cross_check"]
     assert len(check["tried"]) >= 8
     assert set(check["missing"]) <= {"funding_capacity_total", "funding_principal_outstanding"}
+
+
+def test_every_accepted_figure_also_passes_against_the_copy_fetched_from_the_sec():
+    """The model read a markdown copy of each filing. The same proposals must pass the quote
+    check against the text fetched straight from EDGAR, which went through this repo's own
+    HTML-to-text code."""
+    saved = json.loads((SAVED / "report.json").read_text())
+    for role, info in saved["filings"].items():
+        other = info["second_copy"]
+        assert other is not None and other["filing"].endswith(".txt"), role
+        assert other["accepted"] == other["of"] == info["accepted"], (role, other["rejected"])
+    assert saved["totals"]["second_copy_accepted"] == saved["totals"]["accepted"]

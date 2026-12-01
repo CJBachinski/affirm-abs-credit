@@ -455,6 +455,8 @@ class Docs:
         for key in ("requested", "proposed", "accepted", "rejected", "turns"):
             v[f"mon.{key}"] = str(t[key])
         v["mon.cost"] = f"${t['cost_usd']:.2f}"
+        v["mon.sec_found"] = str(t["second_copy_accepted"])
+        v["mon.sec_checked"] = str(t["second_copy_checked"])
         v["mon.cross_found"] = str(len(mon["cross_check"]["found"]))
         v["mon.cross_tried"] = str(len(mon["cross_check"]["tried"]))
         v["mon.flags"] = str(len(mon["comparison"]["flags"]))

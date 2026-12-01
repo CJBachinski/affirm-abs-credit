@@ -2,7 +2,7 @@
 import json
 
 from .compare import compare
-from .filing import ROOT, Filing, normalize
+from .filing import FILINGS, ROOT, Filing, normalize
 from .verify import NUMBER, verify
 
 RUNS = ROOT / "outputs" / "monitor"
@@ -45,6 +45,19 @@ def cross_check(previous: dict, current_filing: Filing) -> dict:
     return {"tried": tried, "found": found, "missing": [m for m in tried if m not in found]}
 
 
+def second_copy(saved: dict, filing: Filing) -> dict | None:
+    """If data/filings holds another copy of the same filing (same accession number, fetched a
+    different way), run the same proposal through the quote check against that copy too."""
+    index = json.loads((FILINGS / "index.json").read_text())
+    other = next((n for n, meta in index.items()
+                  if n != filing.name and meta["accession"] == filing.meta["accession"]), None)
+    if other is None or saved["proposal"] is None:
+        return None
+    v = verify(saved["proposal"], Filing.load(other))
+    return {"filing": other, "accepted": len(v["accepted"]), "of": len(saved["proposal"]["findings"]),
+            "rejected": [{"metric": r.get("metric"), "reason": r["reason"]} for r in v["rejected"]]}
+
+
 def build(name: str) -> dict:
     """Rebuild a run's report from its saved proposals. No model call."""
     folder = RUNS / name
@@ -70,6 +83,7 @@ def build(name: str) -> dict:
             "not_found": v["not_found"] if v else [],
             "unanswered": v["unanswered"] if v else [],
             "verified": v,
+            "second_copy": second_copy(saved, filing),
         }
     if verified.get("current"):
         out["comparison"] = compare(verified["current"], verified.get("previous"))
@@ -84,6 +98,8 @@ def build(name: str) -> dict:
         "not_found": sum(len(x["not_found"]) for x in f.values()),
         "unanswered": sum(len(x["unanswered"]) for x in f.values()),
         "turns": sum(x["turns"] for x in f.values()),
+        "second_copy_accepted": sum(x["second_copy"]["accepted"] for x in f.values() if x["second_copy"]),
+        "second_copy_checked": sum(x["second_copy"]["of"] for x in f.values() if x["second_copy"]),
         "cost_usd": sum(x["cost_usd"] for x in f.values()),
     }
     return out
