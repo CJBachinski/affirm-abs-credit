@@ -1,0 +1,87 @@
+{
+  "_note": "Inputs taken from public sources. Each entry names its source (see sources.json) and where in the source it appears. Nothing in this file is an assumption; assumptions live in assumptions.json.",
+  "deal": {
+    "name": "Affirm Asset Securitization Trust 2026-X2",
+    "short_name": "AFFRM 2026-X2",
+    "closing_date": {"value": "2026-11-17", "source": "SP-PRESALE", "where": "Profile table, 'Expected closing date'; S&P, Fitch and DBRS all assigned final ratings on this date"},
+    "statistical_cutoff_date": {"value": "2026-10-06", "source": "SP-PRESALE", "where": "Transaction Overview, first paragraph"},
+    "legal_final_maturity": {"value": "2031-10-15", "source": "SP-PRESALE", "where": "Preliminary ratings table, 'Expected legal final maturity date'"}
+  },
+  "pool": {
+    "balance": {"value": 525271918, "unit": "USD", "source": "SP-PRESALE", "where": "Credit enhancement summary table, 'Initial pool balance ($)'"},
+    "balance_table1": {"value": 525271917, "unit": "USD", "source": "SP-PRESALE", "where": "Table 1, 'Total outstanding principal balance ($)'"},
+    "original_balance": {"value": 641157277, "unit": "USD", "source": "SP-PRESALE", "where": "Table 1, 'Total original principal balance ($)'"},
+    "loan_count": {"value": 561797, "source": "SP-PRESALE", "where": "Table 1, 'Number of Affirm loans'"},
+    "max_loan_balance": {"value": 23172, "unit": "USD", "source": "SP-PRESALE", "where": "Table 1, 'Maximum outstanding principal balance ($)'"},
+    "wa_contract_rate": {"value": 0.2855, "source": "SP-PRESALE", "where": "Table 1, 'WA interest-bearing contract rate (%)'"},
+    "wa_original_term": {"value": 23.4, "unit": "months", "source": "SP-PRESALE", "where": "Table 1, 'WA original term (mos.)'"},
+    "wa_remaining_term": {"value": 19, "unit": "months", "source": "SP-PRESALE", "where": "Table 1, 'WA remaining term (mos.)'"},
+    "wa_seasoning": {"value": 4, "unit": "months", "source": "SP-PRESALE", "where": "Table 1, 'WA seasoning (mos.)'"},
+    "wa_fico": {"value": 678, "source": "SP-PRESALE", "where": "Table 1, 'WA credit score'"},
+    "largest_merchant_share": {"value": 0.269, "source": "SP-PRESALE", "where": "POS Consumer Installment Loans, last paragraph (Amazon.com Inc.)"},
+    "segments": {
+      "source": "SP-PRESALE",
+      "where": "Table 4, 'Segment CEDRs' (all interest-bearing)",
+      "rows": [
+        {"original_term": 18, "share": 0.498, "cedr": 0.072},
+        {"original_term": 24, "share": 0.329, "cedr": 0.084},
+        {"original_term": 36, "share": 0.146, "cedr": 0.079},
+        {"original_term": 48, "share": 0.027, "cedr": 0.057}
+      ]
+    }
+  },
+  "notes": {
+    "source_amounts": "SP-PRESALE",
+    "where_amounts": "Preliminary ratings table, 'Preliminary amount (mil. $)'; unchanged in SP-FINAL and matched to the dollar on FITCH-ENTITY",
+    "source_coupons": "FITCH-ENTITY",
+    "where_coupons": "'Securities and Obligations', 'Coupon Rate' for each class",
+    "classes": [
+      {"name": "A", "balance": 356920000, "coupon": 0.0525, "sp_rating": "AAA (sf)", "fitch_rating": "AAAsf", "dbrs_rating": "AAA (sf)"},
+      {"name": "B", "balance": 42020000, "coupon": 0.0557, "sp_rating": "AA (sf)", "fitch_rating": "AAsf", "dbrs_rating": "AA (high) (sf)"},
+      {"name": "C", "balance": 38870000, "coupon": 0.0581, "sp_rating": "A (sf)", "fitch_rating": "Asf", "dbrs_rating": "A (high) (sf)"},
+      {"name": "D", "balance": 55950000, "coupon": 0.0644, "sp_rating": "BBB (sf)", "fitch_rating": "NRsf", "dbrs_rating": "BBB (high) (sf)"}
+    ]
+  },
+  "structure": {
+    "oc_target_pct_of_pool": {"value": 0.06, "source": "SP-PRESALE", "where": "Transaction Overview, structural features, second bullet"},
+    "oc_floor": {"value": 2468800, "unit": "USD", "source": "SP-PRESALE", "where": "Transaction Overview, structural features, second bullet"},
+    "reserve_pct_of_initial_notes": {"value": 0.0025, "source": "SP-PRESALE", "where": "Transaction Overview, structural features, third bullet (non-amortizing, fully funded)"},
+    "senior_fee_cap_annual": {"value": 175000, "unit": "USD", "source": "SP-PRESALE", "where": "Table 3, priority 1"},
+    "servicing_fee_rate": {"value": 0.02, "source": "SP-PRESALE", "where": "Table 3, priority 2"},
+    "backup_servicing_fee_monthly": {"value": 2500, "unit": "USD", "source": "SP-PRESALE", "where": "Table 3, priority 2"},
+    "cleanup_call_pct": {"value": 0.10, "source": "SP-PRESALE", "where": "Payment Structure, last paragraph"},
+    "payment_priority": {"source": "SP-PRESALE", "where": "Table 3, 'Payment waterfall', priorities 1 to 19"}
+  },
+  "credit": {
+    "sp_base_gross_loss": {"value": 0.077, "source": "SP-PRESALE", "where": "Rationale, third bullet ('approximately 7.70%'); repeated in SP-FINAL"},
+    "sp_base_recovery_rate": {"value": 0.12, "source": "SP-PRESALE", "where": "S&P Global Ratings' Expected Gross Loss Rate, last paragraph"},
+    "sp_recovery_months": {"value": 48, "source": "SP-PRESALE", "where": "S&P Global Ratings' Expected Gross Loss Rate, last paragraph"},
+    "sp_base_dilution": {"value": 0.012, "source": "SP-PRESALE", "where": "Cash Flow Modeling Assumptions And Results, second paragraph"},
+    "sp_stress_prepayment": {"value": 0.20, "source": "SP-PRESALE", "where": "Table 5, 'Stress prepayment speed of interest-bearing loans (%)'"},
+    "fitch_base_default": {"value": 0.0767, "source": "FITCH-FINAL", "where": "Key Rating Drivers, 'Stable but Limited Performance Trends'"},
+    "fitch_aaa_multiple": {"value": 4.75, "source": "FITCH-FINAL", "where": "Key Rating Drivers, 'Credit Enhancement Mitigates Stressed Losses'"},
+    "fitch_hard_ce": {"value": [0.3229, 0.2429, 0.1689, 0.0623], "source": "FITCH-FINAL", "where": "Key Rating Drivers, 'Credit Enhancement Mitigates Stressed Losses'"},
+    "chargeoff_days_past_due": {"value": 120, "source": "AFRM-10Q", "where": "Note 3. Revenue, 'Interest Income'"},
+    "sp_stress_scenarios": {
+      "source": "SP-PRESALE",
+      "where": "Table 5, 'Stress cash flow analysis assumptions'",
+      "rows": [
+        {"class": "A", "scenario": "AAA", "cumulative_default": 0.2974, "recovery": 0.054, "dilution": 0.036, "prepayment": 0.20},
+        {"class": "B", "scenario": "AA", "cumulative_default": 0.2477, "recovery": 0.060, "dilution": 0.030, "prepayment": 0.20},
+        {"class": "C", "scenario": "A", "cumulative_default": 0.2063, "recovery": 0.066, "dilution": 0.024, "prepayment": 0.20},
+        {"class": "D", "scenario": "BBB", "cumulative_default": 0.1577, "recovery": 0.072, "dilution": 0.018, "prepayment": 0.20}
+      ]
+    }
+  },
+  "presale_stated": {
+    "_note": "Figures the presale states that the model does not take as inputs. They are what the base case is reconciled against.",
+    "source": "SP-PRESALE",
+    "subordination": {"where": "Credit enhancement summary table, 'Subordination (%)'", "value": [0.2605, 0.1805, 0.1065, 0.0]},
+    "hard_ce": {"where": "Credit enhancement summary table, 'Hard credit enhancement (%)'", "value": [0.3205, 0.2405, 0.1665, 0.06]},
+    "oc_initial": {"where": "Credit enhancement summary table, 'Overcollateralization (%)', 'Initial'", "value": 0.06},
+    "oc_floor_pct": {"where": "Credit enhancement summary table, 'Overcollateralization (%)', 'Floor'", "value": 0.0047},
+    "reserve_pct_of_pool": {"where": "Credit enhancement summary table, 'Reserve account (%)'", "value": 0.0024},
+    "class_share_of_notes": {"where": "Transaction Overview, structural features, first bullet", "value": [0.723, 0.085, 0.079, 0.113]},
+    "class_a_paid_within_months_bbb_stress": {"where": "Ratings Stability Sensitivity Analysis, second paragraph ('paid in full in less than 12 months')", "value": 12}
+  }
+}

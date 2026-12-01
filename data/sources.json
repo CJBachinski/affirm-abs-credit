@@ -1,0 +1,93 @@
+{
+  "_note": "Every external source this project cites. 'retrieved' is the date the page was read. Raw copies are kept out of the repository (sources/raw/ is git-ignored) because the rating agencies' text is copyrighted; only extracted figures are committed.",
+  "SP-PRESALE": {
+    "publisher": "S&P Global Ratings",
+    "title": "Presale: Affirm Asset Securitization Trust 2026-X2",
+    "date": "2026-11-02",
+    "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3653149",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "SP-FINAL": {
+    "publisher": "S&P Global Ratings",
+    "title": "Affirm Asset Securitization Trust 2026-X2 Notes Assigned Ratings",
+    "date": "2026-11-17",
+    "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3662169",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "FITCH-FINAL": {
+    "publisher": "Fitch Ratings",
+    "title": "Fitch Rates Affirm Asset Securitization Trust 2026-X2",
+    "date": "2026-11-17",
+    "url": "https://www.fitchratings.com/research/structured-finance/fitch-rates-affirm-asset-securitization-trust-2026-x2-17-11-2026",
+    "retrieved": "2026-11-30",
+    "access": "open (the full presale report behind it needs a Fitch login and was not used)"
+  },
+  "FITCH-ENTITY": {
+    "publisher": "Fitch Ratings",
+    "title": "Affirm Asset Securitization Trust 2026-X2, entity page, 'Securities and Obligations'",
+    "date": "2026-11-17",
+    "url": "https://www.fitchratings.com/entity/affirm-asset-securitization-trust-2026-x2-97978659",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "DBRS-FINAL": {
+    "publisher": "Morningstar DBRS",
+    "title": "Morningstar DBRS Finalizes Provisional Credit Ratings on Affirm Asset Securitization Trust 2026-X2",
+    "date": "2026-11-17",
+    "url": "https://dbrs.morningstar.com/research/493814/morningstar-dbrs-finalizes-provisional-credit-ratings-on-affirm-asset-securitization-trust-2026-x2",
+    "retrieved": "2026-11-30",
+    "access": "open (the presale report needs a free account and was not used)"
+  },
+  "AFRM-10Q": {
+    "publisher": "Affirm Holdings, Inc. (SEC EDGAR, CIK 1820953)",
+    "title": "Form 10-Q for the quarter ended September 30, 2026",
+    "date": "2026-11-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026071153/afrm-20260930.htm",
+    "accession": "0001628280-26-071153",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "AFRM-10K": {
+    "publisher": "Affirm Holdings, Inc. (SEC EDGAR, CIK 1820953)",
+    "title": "Form 10-K for the fiscal year ended June 30, 2026",
+    "date": "2026-08-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026059279/afrm-20260630.htm",
+    "accession": "0001628280-26-059279",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "BIS-IRB-NOTE": {
+    "publisher": "Basel Committee on Banking Supervision",
+    "title": "An Explanatory Note on the Basel II IRB Risk Weight Functions",
+    "date": "2005-07",
+    "url": "https://www.bis.org/publications/explanatory-note-basel-ii-irb-risk-weight-functions.pdf",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "BIS-CRE31": {
+    "publisher": "Basel Committee on Banking Supervision",
+    "title": "Basel Framework, CRE31: IRB approach: risk weight functions (paragraphs 31.15 and 31.16)",
+    "date": "2023-01-01",
+    "url": "https://www.bis.org/basel_framework/chapter/CRE/31.htm",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "FRED-CORCACBS": {
+    "publisher": "Board of Governors of the Federal Reserve System, via FRED (Federal Reserve Bank of St. Louis)",
+    "title": "Charge-Off Rate on Consumer Loans, All Commercial Banks (CORCACBS), quarterly, seasonally adjusted, annualized",
+    "date": "2026-11-17",
+    "url": "https://fred.stlouisfed.org/series/CORCACBS",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  },
+  "FRED-COROCLACBS": {
+    "publisher": "Board of Governors of the Federal Reserve System, via FRED (Federal Reserve Bank of St. Louis)",
+    "title": "Charge-Off Rate on Other Consumer Loans, All Commercial Banks (COROCLACBS), quarterly, seasonally adjusted, annualized",
+    "date": "2026-11-22",
+    "url": "https://fred.stlouisfed.org/series/COROCLACBS",
+    "retrieved": "2026-11-30",
+    "access": "open"
+  }
+}

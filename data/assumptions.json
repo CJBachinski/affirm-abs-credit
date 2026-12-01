@@ -1,0 +1,150 @@
+{
+  "_note": "Inputs the public sources do not state. Each is an assumption, with the reasoning behind it. WALKTHROUGH.md is generated from this file, so the text here is what a reader sees.",
+  "first_payment_date": {
+    "value": "2026-12-15",
+    "label": "First payment date and number of payments",
+    "assumption": "Monthly payments on the 15th, the first on 15 December 2026, so 59 payments to the 15 October 2031 legal final.",
+    "why": "The presale gives the closing date (17 November 2026) and the legal final (15 October 2031) and describes monthly payment dates, but not the first one. The month after closing is the usual first date."
+  },
+  "n_periods": {
+    "value": 59
+  },
+  "day_count": {
+    "value": "30/360, every period one month",
+    "label": "Interest periods",
+    "assumption": "Every period is one-twelfth of a year for note interest and fees, including the first.",
+    "why": "The presale does not give the day count. The first period is really 28 days (17 November to 15 December), so this overstates the first month's note interest by about two days. It is a small error on the cautious side."
+  },
+  "seasoning_months": {
+    "value": 4,
+    "label": "Seasoning of each term bucket",
+    "assumption": "Every loan is 4 months old at the cutoff date, so the 18-, 24-, 36- and 48-month buckets have 14, 20, 32 and 44 payments left.",
+    "why": "The presale gives only the pool's weighted-average seasoning (4 months) and a range (0 to 42). Applying 4 months to every bucket reproduces the stated weighted-average remaining term to within rounding, which is the check that it is reasonable."
+  },
+  "single_contract_rate": {
+    "value": 0.2855,
+    "label": "Loan interest rate",
+    "assumption": "Every loan carries the pool's weighted-average contract rate.",
+    "why": "The presale gives the weighted average (28.55%) and the range (1.99% to 35.99%) but not the rate by term bucket."
+  },
+  "prepayment_cpr": {
+    "value": 0.2,
+    "label": "Voluntary prepayment",
+    "assumption": "20% a year (constant prepayment rate), in the base case and in every stress.",
+    "why": "20% is the only prepayment figure S&P publishes for this deal: the speed it applies to interest-bearing loans in every stress scenario. S&P describes it as higher than Affirm's history so that less excess spread is available, which makes it a cautious base case. I read it as an annual rate; the presale does not say. Sensitivities at 10% and 30% are reported."
+  },
+  "default_timing": {
+    "value": "flat monthly rate by term bucket",
+    "label": "Timing of defaults",
+    "assumption": "In each term bucket a constant share of the loans still paying stops paying each month. The share is solved so that lifetime charge-offs equal S&P's expected rate for that bucket.",
+    "why": "S&P says it used fast and slow default curves but does not publish them. A flat monthly rate is the standard convention when no curve is available. Front-loaded and back-loaded curves are reported as sensitivities."
+  },
+  "cedr_base": {
+    "value": "cutoff pool balance",
+    "label": "What the expected default rates are a percentage of",
+    "assumption": "S&P's cumulative expected default rates are read as a percentage of each bucket's balance at the cutoff date.",
+    "why": "The presale does not say whether the denominator is the original or the cutoff balance. The cutoff balance is the larger loss in dollars for a pool that has already amortized, so it is the cautious reading."
+  },
+  "cedr_scaling": {
+    "value": "scaled to 7.70%",
+    "label": "Scaling the bucket rates to the pool rate",
+    "assumption": "The four bucket rates are scaled up by the same factor so that the pool's lifetime charge-offs are exactly 7.70%.",
+    "why": "The bucket rates in Table 4, weighted by pool share, give 7.66%, while the presale states a base case of 'approximately 7.70%'. The bucket rates are published to one decimal place, which is enough to explain a gap of 0.04 points."
+  },
+  "chargeoff_lag_months": {
+    "value": 0,
+    "label": "When a default becomes a loss",
+    "assumption": "A loan that defaults stops paying and is charged off in the same month. The pool balance, and so the overcollateralization tests, see the loss at once.",
+    "why": "This is how a rating agency's default curve is applied, and it is the reading under which the model reproduces S&P's published stress results (every class repaid under its own stress; Class A repaid in under 12 months under the BBB stress). My first version delayed every charge-off by four months, because Affirm charges off at 120 days past due. That version failed to reconcile: Class D lost money under S&P's BBB stress. The cause was timing: for four months no loss was recognised, so excess spread left the deal before the losses arrived. The public documents do not say how much of that the deal's definitions already prevent, so the 120-day lag is reported as a sensitivity and not used in the base case."
+  },
+  "sensitivity_chargeoff_lag": {
+    "value": 4,
+    "label": "120-day charge-off lag (sensitivity)",
+    "assumption": "Every loan is current at the cutoff date. A loan that stops paying stays in the pool balance for four months, paying nothing, and is then charged off.",
+    "why": "Affirm charges a loan off at 120 days past due (10-Q, Note 3): a payment missed in month t is 120 days late in month t+4. Until then the loan still counts toward the pool balance the overcollateralization tests use. Starting from a pool with no delinquent loans is the harshest version of this, because the first charge-off cannot arrive before month 5."
+  },
+  "recovery_timing": {
+    "value": "straight-line over 48 months after charge-off",
+    "label": "Timing of recoveries",
+    "assumption": "12% of each month's charge-offs is collected in equal instalments over the following 48 months.",
+    "why": "S&P's base case is 12.0% of the defaulted balance 'collected over 48 months'. Equal instalments is my reading of that phrase. Recoveries due after the legal final are not counted."
+  },
+  "base_dilution": {
+    "value": 0.0,
+    "label": "Dilution (merchant returns) in the base case",
+    "assumption": "No loss from returns in the base case.",
+    "why": "The documents require Affirm to pay the trust for refunded purchases. S&P's stress assumes Affirm fails to, and estimates base-case returns at 1.2% of the pool. My base case assumes Affirm performs; a sensitivity removes 1.2% of the pool on day one, and the S&P stress replication uses S&P's own figures."
+  },
+  "senior_fees_at_cap": {
+    "value": true,
+    "label": "Senior transaction fees",
+    "assumption": "The full $175,000 annual cap is paid, one-twelfth each month, while any note is outstanding.",
+    "why": "The presale gives the cap, not the expected fees. The cap is the most the notes can lose to this line."
+  },
+  "reserve_covers_items_1_to_14": {
+    "value": true,
+    "label": "What the reserve account can pay",
+    "assumption": "The reserve can be drawn for anything in priorities 1 to 14, including the fourth-priority principal payment.",
+    "why": "The presale says this in the Payment Structure section, but its structural-features bullet lists only fees, interest and the first three priority principal payments. I follow the waterfall section and test the other reading: it gives the same ultimate loss on every class, because the reserve is still there to repay Class D at the legal final under either reading."
+  },
+  "no_cleanup_call": {
+    "value": true,
+    "label": "10% clean-up call",
+    "assumption": "The call is not exercised; the deal runs to its legal final.",
+    "why": "The call is the administrator's option. It can only be exercised at a price that repays the notes, so ignoring it cannot hide a loss."
+  },
+  "interest_shortfall_carry": {
+    "value": "carried forward without interest",
+    "label": "Unpaid note interest",
+    "assumption": "Note interest that cannot be paid is added to the next month's interest due, with no interest on the shortfall.",
+    "why": "The presale does not describe the treatment. It affects only scenarios severe enough to interrupt interest."
+  },
+  "subordinate_fees": {
+    "value": 0.0,
+    "label": "Subordinate fees and expenses (priorities 17 and 18)",
+    "assumption": "Zero.",
+    "why": "They rank below all note payments, so they cannot affect the notes."
+  },
+  "closing_pool_equals_statistical_pool": {
+    "value": true,
+    "label": "Pool at closing",
+    "assumption": "The pool at closing is the statistical pool as of 6 October 2026, and collections start the month before the first payment date.",
+    "why": "The presale describes the statistical pool and says loans added before closing 'are not expected to be materially different'."
+  },
+  "oc_target_definition": {
+    "value": "max(6.0% of current pool balance, $2,468,800)",
+    "label": "Target overcollateralization",
+    "assumption": "Each month the notes are paid down to the pool balance less the larger of 6.0% of the current pool balance and the $2,468,800 floor.",
+    "why": "This is how I read 'a target level of 6.0% of the outstanding pool balance ... subject to a floor of $2,468,800' together with priority 16."
+  },
+  "monte_carlo": {
+    "paths": 1000000,
+    "seed": 20261117,
+    "correlation_source": "Basel 'other retail' correlation at the base-case default rate",
+    "label": "Monte Carlo loss distribution",
+    "assumption": "Lifetime defaults follow a one-factor Gaussian (Vasicek) model. Each term bucket's expected default rate is S&P's; the asset correlation comes from the Basel 'other retail' formula evaluated at the pool's base-case default rate. Prepayment, recovery and timing are held at the base case.",
+    "why": "A securitization of 561,797 small loans has almost no single-borrower risk; what moves the pool's loss rate is the economy, which is what the single factor stands for. The Basel formula is a published, regulator-set correlation for unsecured consumer loans. It was built for a one-year horizon and bank portfolios, so the results are reported at several correlations, including one fitted to 41 years of bank charge-off data.",
+    "base_case_error_scales": [
+      1.0,
+      1.1,
+      1.25,
+      1.5
+    ],
+    "base_case_error_note": "Fitch's own rating sensitivities raise its base-case default rate by 10%, 25% and 50% (FITCH-FINAL, Rating Sensitivities); the same three steps are used here."
+  },
+  "sensitivity_timing_shapes": {
+    "front_loaded": {
+      "months_1_6": 1.5,
+      "months_7_12": 1.0,
+      "after": 0.5
+    },
+    "back_loaded": {
+      "months_1_6": 0.5,
+      "months_7_12": 1.0,
+      "after": 1.5
+    },
+    "label": "Front- and back-loaded default curves",
+    "assumption": "The monthly default rate is multiplied by 1.5, 1.0 and 0.5 (front-loaded) or 0.5, 1.0 and 1.5 (back-loaded) in months 1 to 6, 7 to 12 and after, then re-solved to the same 7.70% lifetime rate.",
+    "why": "These are illustrative shapes of my own, used only to show which direction timing moves the results."
+  }
+}
