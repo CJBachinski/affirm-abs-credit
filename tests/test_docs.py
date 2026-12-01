@@ -77,3 +77,48 @@ def test_every_source_id_in_the_walkthrough_is_registered():
 def test_every_placeholder_is_filled():
     for path in GENERATED:
         assert "{{" not in path.read_text()
+
+
+def test_figures_in_the_assumption_text_come_from_the_data():
+    """The reasons in assumptions.json are prose, but any number in them has to be one the
+    data or the outputs produce, so the text cannot drift from the model."""
+    from datetime import date
+
+    deal, assume = load_json("deal.json"), load_json("assumptions.json")
+    model = json.loads((ROOT / "outputs" / "model.json").read_text())
+    mc = json.loads((ROOT / "outputs" / "montecarlo.json").read_text())
+    pool, st, cr = deal["pool"], deal["structure"], deal["credit"]
+    closing = date.fromisoformat(deal["deal"]["closing_date"]["value"])
+    cutoff = date.fromisoformat(deal["deal"]["statistical_cutoff_date"]["value"])
+    final = date.fromisoformat(deal["deal"]["legal_final_maturity"]["value"])
+    first = date.fromisoformat(assume["first_payment_date"]["value"])
+    seasoning = assume["seasoning_months"]["value"]
+    terms = [r["original_term"] for r in pool["segments"]["rows"]]
+    pct = lambda x, p=2: f"{100 * x:.{p}f}".rstrip("0").rstrip(".")
+    shapes = assume["sensitivity_timing_shapes"]
+    recon = model["reconciliation"]
+
+    allowed = {str(n) for d in (closing, cutoff, final, first) for n in (d.day, d.year)}
+    allowed |= {str(assume["n_periods"]["value"]), str((first - closing).days), str(30 - (first - closing).days)}
+    allowed |= {str(seasoning)} | {str(t) for t in terms} | {str(t - seasoning) for t in terms}
+    allowed |= {str(x) for x in pool["seasoning_range"]["value"]}
+    allowed |= {pct(pool["wa_contract_rate"]["value"])} | {pct(x) for x in pool["contract_rate_range"]["value"]}
+    allowed |= {pct(assume["prepayment_cpr"]["value"])} | {pct(x) for x in assume["prepayment_cpr"]["sensitivities"]}
+    allowed |= {f"{100 * cr['sp_base_gross_loss']['value']:.2f}", f"{100 * recon['weighted_cedr']:.2f}",
+                f"{100 * (cr['sp_base_gross_loss']['value'] - recon['weighted_cedr']):.2f}"}
+    days = cr["chargeoff_days_past_due"]["value"]
+    allowed |= {str(days), "30", "1", str(days // 30), str(days // 30 + 1)}   # 30 days a month; months t+1, t+4; first loss in month 5
+    allowed |= {pct(cr["sp_base_recovery_rate"]["value"]), f"{100 * cr['sp_base_recovery_rate']['value']:.1f}",
+                str(cr["sp_recovery_months"]["value"]), pct(cr["sp_base_dilution"]["value"])}
+    allowed |= {f"{st['senior_fee_cap_annual']['value']:,}", f"{st['oc_floor']['value']:,}",
+                f"{100 * st['oc_target_pct_of_pool']['value']:.1f}", pct(st["cleanup_call_pct"]["value"]), "14"}
+    allowed |= {f"{pool['loan_count']['value']:,}", str(int(mc["fred"]["last"][:4]) - int(mc["fred"]["first"][:4]))}
+    allowed |= {str(deal["presale_stated"]["class_a_paid_within_months_bbb_stress"]["value"])}
+    allowed |= {f"{v:.1f}" for s in ("front_loaded", "back_loaded") for v in shapes[s].values()} | {"6", "7", "12"}
+
+    for key, entry in assume.items():
+        if not isinstance(entry, dict):
+            continue
+        for field in ("label", "assumption", "why"):
+            for token in re.findall(r"\d[\d,]*(?:\.\d+)?", REFERENCES.sub("", entry.get(field, ""))):
+                assert token.rstrip(",") in allowed, f"{key}.{field}: {token} is not a figure the data produces"

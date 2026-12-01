@@ -31,7 +31,11 @@
     "value": 0.2,
     "label": "Voluntary prepayment",
     "assumption": "20% a year (constant prepayment rate), in the base case and in every stress.",
-    "why": "20% is the only prepayment figure S&P publishes for this deal: the speed it applies to interest-bearing loans in every stress scenario. S&P describes it as higher than Affirm's history so that less excess spread is available, which makes it a cautious base case. I read it as an annual rate; the presale does not say. Sensitivities at 10% and 30% are reported."
+    "why": "20% is the only prepayment figure S&P publishes for this deal: the speed it applies to interest-bearing loans in every stress scenario. S&P says it assumed 'a higher prepayment level' for these loans so that less excess spread is available, which makes it a cautious base case. I read it as an annual rate; the presale does not say. Sensitivities at 10% and 30% are reported.",
+    "sensitivities": [
+      0.1,
+      0.3
+    ]
   },
   "default_timing": {
     "value": "flat monthly rate by term bucket",

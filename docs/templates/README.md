@@ -118,7 +118,7 @@ S&P publishes the assumptions behind each rating (Table 5 of the presale) and sa
 
 All four classes are repaid, with interest on time. S&P also says Class A is repaid in under {{sp.a_months}} months in its 'BBB' scenario; in my model it is repaid in month {{sp.D.a_payoff}}.
 
-Two parts of S&P's stress are not in my model. S&P defers payments on {{sp.mod_pct}} of the pool for {{sp.mod_months}} months, and it uses default curves it does not publish. Both make its stress somewhat harder than my version of it, so the cushions in the last column are upper bounds.
+Two parts of S&P's stress are not in my model. S&P defers payments on {{sp.mod_pct}} of the pool for {{sp.mod_months}} months, and it runs fast and slow default curves that it does not publish. My own back-loaded sensitivity (section 4.4) suggests a slow curve would be harder on Class D than the flat rate I use. So the cushions in the last column are best read as upper bounds.
 
 ### 4.4 Sensitivities
 
@@ -154,7 +154,7 @@ The simulation agrees with the break-evens. In the first row, the worst simulate
 
 It also agrees with a formula. A class is impaired when the economy number falls below a threshold, so the probability can be worked out without simulating anything. For Class D in the first row the formula gives {{mc.d_analytic}} and the simulation {{mc.d_prob}}.
 
-What neither check covers is a base case that is simply too low. Fitch's own sensitivity analysis raises its base case by {{mc.fitch_steps}}, so I did the same:
+What neither check covers is a base case that is simply too low. Fitch's own sensitivity analysis raises its base case by {{mc.fitch_steps}}, so I did the same. These figures come from the formula, not from new simulations, which is why the first row differs slightly from the table above.
 
 {{table.base_error}}
 

@@ -29,6 +29,7 @@ from absmodel.workbook import PATH  # noqa: E402
 SOFFICE = ("soffice", "/Applications/LibreOffice.app/Contents/MacOS/soffice", "libreoffice")
 CELL = re.compile(r'<c r="([A-Z]+[0-9]+)"([^>]*)><f>(.*?)</f><v />', re.S)
 FIXED_TIME = (2026, 11, 17, 0, 0, 0)      # so the same inputs give the same file, byte for byte
+MODIFIED = re.compile(rb"(<dcterms:modified[^>]*>)[^<]*(</dcterms:modified>)")
 
 
 def find_soffice() -> str:
@@ -88,6 +89,8 @@ def recalculate(path: Path = PATH) -> dict:
             with zipfile.ZipFile(rebuilt, "w", zipfile.ZIP_DEFLATED) as zout:
                 for item in zin.infolist():
                     data = new_xml[item.filename].encode("utf-8") if item.filename in new_xml else zin.read(item)
+                    if item.filename == "docProps/core.xml":      # openpyxl stamps the save time here
+                        data = MODIFIED.sub(rb"\g<1>2026-11-17T00:00:00Z\g<2>", data)
                     info = zipfile.ZipInfo(item.filename, date_time=FIXED_TIME)
                     info.compress_type = zipfile.ZIP_DEFLATED
                     info.external_attr = item.external_attr

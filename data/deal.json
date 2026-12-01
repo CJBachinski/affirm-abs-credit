@@ -112,6 +112,23 @@
           "cedr": 0.057
         }
       ]
+    },
+    "seasoning_range": {
+      "value": [
+        0,
+        42
+      ],
+      "unit": "months",
+      "source": "SP-PRESALE",
+      "where": "Table 1, 'Seasoning range (mos.)'"
+    },
+    "contract_rate_range": {
+      "value": [
+        0.0199,
+        0.3599
+      ],
+      "source": "SP-PRESALE",
+      "where": "Table 1, 'Interest-bearing contract rate range (%)'"
     }
   },
   "notes": {

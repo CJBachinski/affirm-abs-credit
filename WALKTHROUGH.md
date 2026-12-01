@@ -95,7 +95,7 @@ Everything the public documents do not state. Each is in `data/assumptions.json`
 
 **Voluntary prepayment.** 20% a year (constant prepayment rate), in the base case and in every stress.
 
-*Why:* 20% is the only prepayment figure S&P publishes for this deal: the speed it applies to interest-bearing loans in every stress scenario. S&P describes it as higher than Affirm's history so that less excess spread is available, which makes it a cautious base case. I read it as an annual rate; the presale does not say. Sensitivities at 10% and 30% are reported.
+*Why:* 20% is the only prepayment figure S&P publishes for this deal: the speed it applies to interest-bearing loans in every stress scenario. S&P says it assumed 'a higher prepayment level' for these loans so that less excess spread is available, which makes it a cautious base case. I read it as an annual rate; the presale does not say. Sensitivities at 10% and 30% are reported.
 
 **Timing of defaults.** In each term bucket a constant share of the loans still paying stops paying each month. The share is solved so that lifetime charge-offs equal S&P's expected rate for that bucket.
 

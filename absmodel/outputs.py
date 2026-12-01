@@ -158,8 +158,7 @@ def build_model(deal: Deal | None = None) -> dict:
                            sens_cfg["back_loaded"]["after"])
     cases = [
         ("base", "Base case", {}),
-        ("cpr_10", "Prepayment 10% a year", {"cpr": 0.10}),
-        ("cpr_30", "Prepayment 30% a year", {"cpr": 0.30}),
+        *[(f"cpr_{round(100 * x)}", f"Prepayment {x:.0%} a year", {"cpr": x}) for x in a["prepayment_cpr"]["sensitivities"]],
         ("recovery_0", "No recoveries", {"recovery": 0.0}),
         ("dilution", f"Returns of {d['credit']['sp_base_dilution']['value']:.1%} of the pool, not covered by Affirm",
          {"dilution": d["credit"]["sp_base_dilution"]["value"]}),
