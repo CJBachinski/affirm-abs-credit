@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img">
+<title>How much loss each class can absorb</title>
+<desc>Class A breaks at 47.7% gross loss, 6.2 times the base case, against an S&amp;P stress of 29.74%; Class B breaks at 40.0% gross loss, 5.2 times the base case, against an S&amp;P stress of 24.77%; Class C breaks at 32.7% gross loss, 4.2 times the base case, against an S&amp;P stress of 20.63%; Class D breaks at 22.4% gross loss, 2.9 times the base case, against an S&amp;P stress of 15.77%</desc>
+<rect width="760" height="350" fill="#fcfcfb"/>
+<text x="24.0" y="30.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="600">How much loss each class can absorb</text>
+<text x="24.0" y="49.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="400">Break-even from the cash-flow model; prepayment, recovery and timing at the base case</text>
+<line x1="92.0" y1="104" x2="92.0" y2="296" stroke="#e1e0d9" stroke-width="1"/>
+<text x="92.0" y="314.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">0%</text>
+<line x1="195.6" y1="104" x2="195.6" y2="296" stroke="#e1e0d9" stroke-width="1"/>
+<text x="195.6" y="314.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">10%</text>
+<line x1="299.2" y1="104" x2="299.2" y2="296" stroke="#e1e0d9" stroke-width="1"/>
+<text x="299.2" y="314.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">20%</text>
+<line x1="402.8" y1="104" x2="402.8" y2="296" stroke="#e1e0d9" stroke-width="1"/>
+<text x="402.8" y="314.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">30%</text>
+<line x1="506.4" y1="104" x2="506.4" y2="296" stroke="#e1e0d9" stroke-width="1"/>
+<text x="506.4" y="314.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">40%</text>
+<line x1="610.0" y1="104" x2="610.0" y2="296" stroke="#e1e0d9" stroke-width="1"/>
+<text x="610.0" y="314.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">50%</text>
+<text x="351.0" y="336.0" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">Cumulative gross loss, % of the cutoff pool balance</text>
+<line x1="171.8" y1="104" x2="171.8" y2="296" stroke="#52514e" stroke-width="1"/>
+<text x="176.8" y="100.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">S&amp;P base case 7.70%</text>
+<text x="80.0" y="139.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="600">Class A</text>
+<path d="M92.0,124.0 h490.4 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-490.4 z" fill="#2a78d6"/>
+<text x="594.4" y="139.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">47.7%  (6.2x base)</text>
+<line x1="400.1" y1="119.0" x2="400.1" y2="151.0" stroke="#fcfcfb" stroke-width="6"/>
+<line x1="400.1" y1="119.0" x2="400.1" y2="151.0" stroke="#0b0b0b" stroke-width="2"/>
+<text x="80.0" y="185.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="600">Class B</text>
+<path d="M92.0,170.0 h410.3 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-410.3 z" fill="#2a78d6"/>
+<text x="514.3" y="185.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">40.0%  (5.2x base)</text>
+<line x1="348.6" y1="165.0" x2="348.6" y2="197.0" stroke="#fcfcfb" stroke-width="6"/>
+<line x1="348.6" y1="165.0" x2="348.6" y2="197.0" stroke="#0b0b0b" stroke-width="2"/>
+<text x="80.0" y="231.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="600">Class C</text>
+<path d="M92.0,216.0 h334.5 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-334.5 z" fill="#2a78d6"/>
+<text x="438.5" y="231.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">32.7%  (4.2x base)</text>
+<line x1="305.7" y1="211.0" x2="305.7" y2="243.0" stroke="#fcfcfb" stroke-width="6"/>
+<line x1="305.7" y1="211.0" x2="305.7" y2="243.0" stroke="#0b0b0b" stroke-width="2"/>
+<text x="80.0" y="277.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="600">Class D</text>
+<path d="M92.0,262.0 h228.2 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-228.2 z" fill="#2a78d6"/>
+<text x="332.2" y="277.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">22.4%  (2.9x base)</text>
+<line x1="255.4" y1="257.0" x2="255.4" y2="289.0" stroke="#fcfcfb" stroke-width="6"/>
+<line x1="255.4" y1="257.0" x2="255.4" y2="289.0" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="92" y1="104" x2="92" y2="296" stroke="#c3c2b7" stroke-width="1"/>
+<rect x="24" y="59" width="18" height="10" fill="#2a78d6"/>
+<text x="48.0" y="68.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">Loss at which the class first loses a dollar</text>
+<line x1="330" y1="57" x2="330" y2="71" stroke="#0b0b0b" stroke-width="2"/>
+<text x="338.0" y="68.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">Default rate in S&amp;P's stress for the class's rating</text>
+</svg>

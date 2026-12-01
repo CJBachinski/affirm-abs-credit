@@ -89,5 +89,13 @@
     "url": "https://fred.stlouisfed.org/series/COROCLACBS",
     "retrieved": "2026-11-30",
     "access": "open"
+  },
+  "DBRS-2024X1": {
+    "publisher": "Morningstar DBRS",
+    "title": "Morningstar DBRS Takes Credit Rating Action on Affirm Asset Securitization Trust 2024-X1",
+    "date": "2026-11",
+    "url": "https://dbrs.morningstar.com/research/493127",
+    "retrieved": "2026-11-30",
+    "access": "open"
   }
 }

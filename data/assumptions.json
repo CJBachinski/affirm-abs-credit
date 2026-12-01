@@ -85,7 +85,7 @@
     "value": true,
     "label": "What the reserve account can pay",
     "assumption": "The reserve can be drawn for anything in priorities 1 to 14, including the fourth-priority principal payment.",
-    "why": "The presale says this in the Payment Structure section, but its structural-features bullet lists only fees, interest and the first three priority principal payments. I follow the waterfall section and test the other reading: it gives the same ultimate loss on every class, because the reserve is still there to repay Class D at the legal final under either reading."
+    "why": "The presale says this in the Payment Structure section, but its structural-features bullet lists only fees, interest and the first three priority principal payments. I follow the waterfall section and test the other reading. It makes almost no difference, because under either reading the reserve is still there to repay Class D at the legal final."
   },
   "no_cleanup_call": {
     "value": true,
