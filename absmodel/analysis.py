@@ -1,7 +1,7 @@
 """Calibration, the base case, break-evens, the S&P stress replication and sensitivities."""
 import numpy as np
 
-from .engine import CENT, run, run_collateral
+from .engine import run, run_collateral
 from .inputs import Deal
 
 K_MAX = 80.0     # the largest hazard multiple searched; monthly rates are capped at 100%

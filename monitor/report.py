@@ -1,6 +1,5 @@
 """Assemble a monitor run: verify each proposal, compare the two filings, and write the report."""
 import json
-from pathlib import Path
 
 from .compare import compare
 from .filing import ROOT, Filing, normalize

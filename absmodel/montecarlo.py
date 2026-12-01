@@ -110,7 +110,7 @@ def wilson(k: int, n: int, zc: float = 1.959964):
 def simulate(deal: Deal, rho: float, paths: int, seed: int, chunk: int = 100_000, **kw) -> dict:
     """Draw `paths` values of the factor and run each through the waterfall."""
     grid = hazard_grid(deal, rho, **kw)
-    z_grid, rate_grid, haz_grid = grid
+    z_grid, _, haz_grid = grid
     rng = np.random.default_rng(seed)
     c = len(deal.classes)
     impaired = np.zeros(c, dtype=np.int64)

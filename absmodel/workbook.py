@@ -309,7 +309,7 @@ STOCKS = {"beg", "end", "dq", "nrem", "pool_beg", "pool_end", "cum_co", "res_beg
           "bal", "carry"}
 
 
-def build_scenario(wb, deal, aj, sc, n_scen) -> dict:
+def build_scenario(wb, deal, aj, sc) -> dict:
     ws = wb.create_sheet(sc["sheet"])
     ws.sheet_view.showGridLines = False
     R = scenario_layout()
@@ -655,7 +655,7 @@ def build(path=PATH, model=None):
     rows = scenario_layout()
     build_summary(wb, deal, dj, model, rows)
     for sc in model["workbook_scenarios"]:
-        build_scenario(wb, deal, aj, sc, len(model["workbook_scenarios"]))
+        build_scenario(wb, deal, aj, sc)
     wb.calculation.fullCalcOnLoad = True          # Excel recalculates everything when it opens the file
     wb.properties.creator = "Chris Bachinski"
     wb.properties.created = wb.properties.modified = datetime(2026, 11, 17)   # fixed, so builds are repeatable
